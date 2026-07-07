@@ -3,9 +3,8 @@
 Cross-language reference of key OrcaSlicer terms, to keep translations
 **consistent** within each language. The base column is English (the `msgid`).
 
-This is a companion to the [Localization and translation guide](localization_guide):
-before translating a recurring term, check here for the established form so the
-same English word is always rendered the same way within a language.
+This is a companion to the [Localization and translation guide](localization_guide):  
+before translating a recurring term, check here for the established form so the same English word is always rendered the same way within a language.
 
 - [Kept in English (do not translate)](#kept-in-english-do-not-translate)
 - [Translation table glossary](#translation-table-glossary)
@@ -19,9 +18,8 @@ same English word is always rendered the same way within a language.
 
 ## Kept in English (do not translate)
 
-These are written verbatim in the `msgstr` in essentially all languages.
-Languages with non-Latin scripts (ja, ko, zh, ru, uk, th) keep the Latin
-acronyms/brand names but may add a translated descriptor.
+These are written verbatim in the `msgstr` in essentially all languages.  
+Languages with non-Latin scripts (ja, ko, zh, ru, uk, th) keep the Latin acronyms/brand names but may add a translated descriptor.
 
 | Term | What it is, and why it stays in English |
 | --- | --- |
@@ -41,7 +39,7 @@ acronyms/brand names but may add a translated descriptor.
 | **UTF-8** / UTF8 | Unicode text-encoding standard. Standard name. |
 | **I3**, **CoreXY**, **H-bot**, **Delta** | Printer motion-system / frame types (I3 is Prusa i3 style; CoreXY and H-bot are belt arrangements; Delta is the parallel-arm type). Established machine-design names. |
 | **Arachne** | Name of variable-width wall-generation engine. Proper name of the algorithm. |
-| **Pressure Advance** | Firmware feature that compensates for extrusion-pressure lag. Established firmware term shared across slicers and firmware — kept in English so it matches firmware settings and documentation. |
+| **Pressure Advance** | Firmware feature that compensates for extrusion-pressure lag. Established firmware term shared across slicers and firmware — kept in English so it matches firmware settings and documentation. In *"Adaptive Pressure Advance"*, only the *"Pressure Advance"* part stays in English; the qualifier *"Adaptive"* is translatable (e.g. es: *"Pressure Advance adaptativo"*). |
 | **Bowden** | Extruder drive type, named after the Bowden cable. Proper noun / established term. |
 | **File formats**: 3MF, STL, STEP, OBJ, AMF, ZIP | File-format names and extensions. Extensions are fixed identifiers, not words, so they are never translated. |
 | **Materials**: PLA, PETG, TPU, ABS, ASA, PC, PA, PVA, PEI | Polymer/material abbreviations (PEI is also the plate surface). International standard chemical abbreviations. |
@@ -59,7 +57,11 @@ acronyms/brand names but may add a translated descriptor.
 | **Brim** | Umrandung | Borde de adherencia | Bordure | Tesa | Borda | Rand | Vora d'Adherència | Límec | — | Perem | Kraštas | — | Kenar | Кайма | Кайма | ブリム | 브림 | Brim | 邊緣 | ขอบยึดชิ้นงาน | — |
 | **Skirt** | Saum | Falda | Jupe | Gonna | Saia | — | Faldilla | Okraj | — | Szoknya | Apvadas | — | Etek | Юбка | Спідниця | スカート | 스커트 | 裙边 | Skirt | เส้นล้อมชิ้นงาน | Viền |
 | **Raft** | Druckbasis (Raft) | Balsa/capa base de impresión | Radeau | Zattera | Jangada | Vlot | Vora d'Adherència | — | Tratwa (raft) | Tutaj | Platforma | — | — | Подложка | Підкладка | ラフト | 라프트 | 筏层 | 筏層 | ฐานรองชิ้นงาน | Bè |
-| **Prime tower** | Reinigungsturm | Torre de Purga | Tour d’amorçage | Torre di spurgo | Torre de preparo | Prime toren | Torre de Purga | Základní věž | Wieża czyszcząca | Törlőtorony | Valymo bokštas | Prime torn | Prime Kulesi | Черновая башня | Підготовча вежа | プライムタワー | 프라임 타워 | 擦拭塔 | 換料塔 | ทาวเวอร์ไล่เส้น | — |
+| **Prime tower** | Reinigungsturm | Torre de purga | Tour d’amorçage | Torre di spurgo | Torre de preparo | Prime toren | Torre de Purga | Základní věž | Wieża czyszcząca | Törlőtorony | Valymo bokštas | Prime torn | Prime Kulesi | Черновая башня | Підготовча вежа | プライムタワー | 프라임 타워 | 擦拭塔 | 換料塔 | ทาวเวอร์ไล่เส้น | — |
+| **Wipe tower** *(= Prime tower)* | Reinigungsturm | Torre de purga | Tour d’essuyage | Torre di spurgo | Torre de limpeza | Afveegblok | Torre de Purga | Věž na očištění trysky | Wieża czyszcząca | Törlőtorony | Valymo bokštas | — | Silme kulesi | Черновая башня | Вежа протирання | ワイプタワー | 프라임 타워 | 擦拭塔 | 換料塔 | ทาวเวอร์เช็ดหัวฉีด | — |
+| **PA Tower** *(Pressure Advance calibration)* | PA Turm | Torre PA | Tour PA | Torre AP | Torre de PA | PA-toren | Torre PA( Pressure Advance ) | PA věž | Wieża PA | PA-torony | PA bokštelis | PA torn | PA Kulesi | Башня | РА Вежа | PAタワー | PA 타워 | PA塔 | PA 塔 | พีเอ ทาวเวอร์ | Tháp PA |
+| **Ringing Tower** *(input-shaping calibration)* | Ringing Turm | Torre de resonancia | Tour de résonance | Torre Ringing | Torre de Anéis | — | Torre de Ringing | Věž s ringingem | — | Rezonanciatorony | Bangavimo bokštelis | — | Titreşim Test Kulesi | Полный тест (Ringing Tower) | — | リンギングタワー | — | 振纹塔 | 振鈴塔 | ริงกิ้งทาวเวอร์ | Tháp rung |
+| **Fast Tower** *(input-shaping calibration)* | Schneller Turm | Torre rápida | Tour rapide | Torre veloce | Torre Rápida | — | Torre ràpida | Rychlá věž | — | Gyors torony | Greitasis bokštelis | — | Hız Kulesi | Быстрый тест (Fast Tower) | — | 高速タワー | — | 快速塔 | 快速塔 | ฟาสท์ ทาวเวอร์ | Tháp nhanh |
 | **Bridge** | Überbrückung | Puente | Pont | Ponte | Ponte | Brug | Pont | Můstky | Mosty | Áthidalás | Tiltas | Bridge/bro | Köprü | Мосты | Міст | ブリッジ | 브릿지 | 桥接 | 橋接 | สะพาน | Cầu |
 | **Ironing** | Glätten | Alisado | Lissage | Stiratura | Alisamento | Strijken | Planxat | Vyhlazování | Prasowanie | Vasalás | Lyginimas | Strykning | Ütüleme | Разглаживание | Розгладжування | アイロン | 다림질 | 熨烫 | 熨燙 | รีดผิว | — |
 | **Support** | Stützen | Soportes | Supports | Supporto | Suporte | Ondersteuning | Suport | Podpora | Podpora | Támasz | Atramos | — | Destek | Поддержки | Підтримки | サポート | 서포트 | 支撑 | 支撐 | ส่วนรองรับ | — |
